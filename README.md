@@ -8,4 +8,4 @@ I'm building [Aksa](https://aksaspace.com) with my team. Aksa is a social action
 
 Economics at Universitas Diponegoro. 1st Outstanding Student at FEB, out of 6,000+. Product, Design, Marketing.
 
-[LinkedIn](https://www.linkedin.com/in/harisfarrasi) · [X](https://x.com/harisfarrasi) · [Threads](https://www.threads.net/@haris.farrasi)
+[harisfarrasi.tech](https://harisfarrasi.tech) · [LinkedIn](https://www.linkedin.com/in/harisfarrasi) · [X](https://x.com/harisfarrasi) · [Threads](https://www.threads.net/@haris.farrasi)
